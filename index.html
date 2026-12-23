@@ -10,20 +10,61 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Poppins,sans-serif;background:#080b16;color:#f1f5f9}
-a{text-decoration:none;color:inherit}
-:root{--purple:#a78bfa;--blue:#38bdf8;--muted:#a3adc2;--card:#111827}
 
-nav{position:fixed;top:0;width:100%;padding:17px 8%;display:flex;justify-content:space-between;align-items:center;background:#080b16f5;backdrop-filter:blur(12px);border-bottom:1px solid #27334a;z-index:1000}
+:root{
+--purple:#a78bfa;
+--blue:#38bdf8;
+--background:#080b16;
+--card:#111827;
+--muted:#a3adc2;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--background);
+color:#fff;
+}
+
+a{text-decoration:none;color:inherit}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#080b16f5;
+border-bottom:1px solid #27334a;
+z-index:1000;
+}
+
 .logo{font-size:27px;font-weight:800;color:var(--purple)}
 .logo span{color:var(--blue)}
+
 .nav-links{display:flex;gap:20px;list-style:none}
 .nav-links a{font-size:13px;color:var(--muted)}
 .nav-links a:hover{color:var(--blue)}
-.menu-btn{display:none;background:none;border:0;color:white;font-size:25px}
+
+.menu-btn{
+display:none;
+background:none;
+border:none;
+color:white;
+font-size:25px;
+cursor:pointer;
+}
 
 section{padding:100px 9%;scroll-margin-top:65px}
-.gradient{background:linear-gradient(90deg,#a78bfa,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.gradient{
+background:linear-gradient(90deg,#a78bfa,#38bdf8);
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+}
+
 .section-title{text-align:center;margin-bottom:45px}
 .section-title h2{font-size:36px}
 .section-title p{color:var(--muted);font-size:14px;margin-top:8px}
@@ -31,41 +72,107 @@ section{padding:100px 9%;scroll-margin-top:65px}
 .grid{display:grid;gap:22px}
 .two{grid-template-columns:repeat(2,1fr)}
 .three{grid-template-columns:repeat(3,1fr)}
-.card{background:var(--card);border:1px solid #27334a;padding:25px;border-radius:15px;transition:.3s}
+
+.card{
+background:var(--card);
+border:1px solid #27334a;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
 .card:hover{transform:translateY(-6px);border-color:var(--purple)}
 .card h3{color:var(--blue);font-size:19px;margin-bottom:12px}
 .card p,.card li{color:var(--muted);font-size:14px;line-height:1.9}
 .card ul{padding-left:20px;margin-top:12px}
-.card li{margin-bottom:6px}
 
-.hero{min-height:100vh;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:45px;padding-top:130px}
+.hero{
+min-height:100vh;
+display:grid;
+grid-template-columns:1.3fr .7fr;
+align-items:center;
+gap:45px;
+padding-top:130px;
+}
+
 .tag{color:var(--blue);letter-spacing:3px;font-size:12px;margin-bottom:20px}
 .hero h1{font-size:clamp(40px,6vw,65px);line-height:1.2}
 .hero h2{color:var(--muted);font-size:22px;margin:17px 0}
 .hero p{color:var(--muted);font-size:15px;line-height:1.9}
+
 .buttons{display:flex;gap:15px;margin-top:27px;flex-wrap:wrap}
 .btn{display:inline-block;padding:12px 23px;border-radius:8px;font-size:14px;font-weight:600;transition:.3s}
 .primary{background:linear-gradient(90deg,#8b5cf6,#0ea5e9);color:white}
 .secondary{border:1px solid var(--purple);color:var(--purple)}
 .btn:hover{transform:translateY(-4px)}
 
-.profile-container{width:min(310px,80vw);aspect-ratio:1;justify-self:center;padding:7px;border-radius:30px;background:linear-gradient(135deg,var(--purple),var(--blue));box-shadow:0 0 60px #8b5cf655;animation:float 4s ease-in-out infinite}
-.profile-container img{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:24px;display:block}
+.profile-container{
+width:min(310px,80vw);
+aspect-ratio:1;
+justify-self:center;
+padding:7px;
+border-radius:30px;
+background:linear-gradient(135deg,var(--purple),var(--blue));
+box-shadow:0 0 60px #8b5cf655;
+animation:float 4s ease-in-out infinite;
+}
+
+.profile-container img{
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+border-radius:24px;
+display:block;
+}
+
 @keyframes float{50%{transform:translateY(-15px)}}
 
-.about-text{max-width:850px;margin:auto;text-align:center;color:var(--muted);line-height:2}
+.about-text{
+max-width:850px;
+margin:auto;
+text-align:center;
+color:var(--muted);
+line-height:2;
+}
+
 .skill-box h3{color:var(--purple)}
-.skill{display:inline-block;padding:7px 12px;margin:5px 3px;background:#202942;border-radius:6px;color:#dbeafe;font-size:12px}
+.skill{
+display:inline-block;
+padding:7px 12px;
+margin:5px 3px;
+background:#202942;
+border-radius:6px;
+color:#dbeafe;
+font-size:12px;
+}
 
 .timeline{border-left:2px solid #51427e;padding-left:25px;margin-left:8px}
 .timeline-item{position:relative;margin-bottom:30px}
 .timeline-item:last-child{margin-bottom:0}
-.timeline-item:before{content:"";position:absolute;left:-32px;top:9px;width:11px;height:11px;background:var(--blue);border-radius:50%}
+.timeline-item:before{
+content:"";
+position:absolute;
+left:-32px;
+top:9px;
+width:11px;
+height:11px;
+background:var(--blue);
+border-radius:50%;
+}
 .timeline-item h3{color:var(--blue)}
 .sub{color:var(--purple);font-size:13px;margin:5px 0}
 
 .featured{background:linear-gradient(135deg,#171b35,#102435);border-color:#7965c7}
-.project-label{display:inline-block;background:#34275b;color:#d7caff;padding:6px 12px;border-radius:20px;font-size:11px;margin-bottom:15px}
+.project-label{
+display:inline-block;
+background:#34275b;
+color:#d7caff;
+padding:6px 12px;
+border-radius:20px;
+font-size:11px;
+margin-bottom:15px;
+}
 .featured h3{color:white;font-size:21px}
 .project-tags{margin-top:15px}
 .achievement{border-left:3px solid var(--purple)}
@@ -73,10 +180,23 @@ section{padding:100px 9%;scroll-margin-top:65px}
 .contact-box{max-width:750px;margin:auto;text-align:center}
 .contact-box p{color:var(--muted);margin:15px 0 25px}
 .contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
-.contact-links a{border:1px solid #27334a;padding:11px 17px;border-radius:8px;color:var(--blue);font-size:13px}
+.contact-links a{
+border:1px solid #27334a;
+padding:11px 17px;
+border-radius:8px;
+color:var(--blue);
+font-size:13px;
+}
 .contact-links a:hover{background:#202942;border-color:var(--purple)}
 
-footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #27334a;font-size:13px}
+footer{
+text-align:center;
+padding:25px;
+color:var(--muted);
+border-top:1px solid #27334a;
+font-size:13px;
+}
+
 .reveal{opacity:0;transform:translateY(25px);transition:.8s}
 .reveal.show{opacity:1;transform:translateY(0)}
 
@@ -86,10 +206,21 @@ footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #2
 .buttons{justify-content:center}
 .three{grid-template-columns:repeat(2,1fr)}
 }
+
 @media(max-width:650px){
 nav{padding:15px 6%}
 .menu-btn{display:block}
-.nav-links{display:none;position:absolute;top:65px;left:0;width:100%;padding:25px;background:#111827;flex-direction:column;text-align:center}
+.nav-links{
+display:none;
+position:absolute;
+top:65px;
+left:0;
+width:100%;
+padding:25px;
+background:#111827;
+flex-direction:column;
+text-align:center;
+}
 .nav-links.active{display:flex}
 section{padding:80px 6%}
 .two,.three{grid-template-columns:1fr}
@@ -119,7 +250,13 @@ section{padding:80px 6%}
 <div class="tag">WELCOME TO MY PORTFOLIO</div>
 <h1>Hello, I'm<br><span class="gradient">Leela Supriya</span></h1>
 <h2>I'm a <span class="gradient" id="typing"></span></h2>
-<p>A passionate Computer Science and Data Science student interested in Artificial Intelligence, Data Analytics and Software Development. I love exploring new technologies and building innovative solutions to real-world problems.</p>
+<p>
+A passionate Computer Science and Data Science student
+interested in Artificial Intelligence, Data Analytics
+and Software Development. I love exploring new
+technologies and building innovative solutions to
+real-world problems.
+</p>
 <div class="buttons">
 <a href="#projects" class="btn primary">Explore My Work</a>
 <a href="#contact" class="btn secondary">Contact Me</a>
@@ -127,7 +264,7 @@ section{padding:80px 6%}
 </div>
 
 <div class="profile-container">
-<img src="profile.jpeg" alt="Leela Supriya">
+<img src="profile.jpeg" alt="Leela Supriya Profile Photo">
 </div>
 </section>
 
@@ -136,17 +273,35 @@ section{padding:80px 6%}
 <h2>About <span class="gradient">Me</span></h2>
 <p>Get to know me better</p>
 </div>
+
 <div class="about-text reveal">
-I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and Engineering (Data Science) at JB Institute of Engineering and Technology. I'm passionate about programming, Artificial Intelligence, Data Analytics and technology. Through internships, hackathons and projects, I'm continuously improving my technical and problem-solving skills.
+I'm Juttu Leela Supriya, a B.Tech student specializing
+in Computer Science and Engineering (Data Science) at
+JB Institute of Engineering and Technology.
+
+I'm passionate about programming, Artificial Intelligence,
+Data Analytics and technology. Through internships,
+hackathons and projects, I'm continuously improving
+my technical and problem-solving skills.
 </div>
+
 <div class="grid two" style="margin-top:30px">
 <div class="card reveal">
 <h3>🎓 Education</h3>
-<p>JB Institute of Engineering and Technology<br>B.Tech – CSE (Data Science)<br>Expected Graduation: 2028</p>
+<p>
+JB Institute of Engineering and Technology<br>
+B.Tech – CSE (Data Science)<br>
+Expected Graduation: 2028
+</p>
 </div>
 <div class="card reveal">
 <h3>💡 Interests</h3>
-<p>Artificial Intelligence<br>Data Analytics<br>Python Programming<br>Software Development</p>
+<p>
+Artificial Intelligence<br>
+Data Analytics<br>
+Python Programming<br>
+Software Development
+</p>
 </div>
 </div>
 </section>
@@ -156,6 +311,7 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 <h2>Technical <span class="gradient">Skills</span></h2>
 <p>Technologies and tools I work with</p>
 </div>
+
 <div class="grid three">
 <div class="card skill-box reveal">
 <h3>💻 Programming</h3>
@@ -186,23 +342,51 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 <h2>Internship <span class="gradient">Experience</span></h2>
 <p>My practical learning journey</p>
 </div>
+
 <div class="card reveal">
 <div class="timeline">
+
+<div class="timeline-item">
+<h3>Oasis Infobyte</h3>
+<div class="sub">Python Development Intern</div>
+<p>
+Completed an internship focused on Python development
+and practical application building. Developed a Pizza
+Delivery Application as part of the internship,
+gaining hands-on experience in programming and
+application development.
+</p>
+</div>
+
 <div class="timeline-item">
 <h3>Tao Digital</h3>
-<div class="sub">AI Annotation Intern | Audio/Data Annotation</div>
-<p>Performed audio and data annotation tasks with attention to accuracy and consistency. Gained practical exposure to annotated datasets used in AI and Machine Learning.</p>
+<div class="sub">AI Annotation Intern</div>
+<p>
+Performed audio and data annotation tasks with
+attention to accuracy and consistency. Gained
+practical exposure to annotated datasets used
+in AI and Machine Learning.
+</p>
 </div>
+
 <div class="timeline-item">
 <h3>Codsoft</h3>
 <div class="sub">Python Programming Intern</div>
-<p>Worked on Python programming tasks and strengthened practical coding and problem-solving skills.</p>
+<p>
+Worked on Python programming tasks and strengthened
+practical coding and problem-solving skills.
+</p>
 </div>
+
 <div class="timeline-item">
 <h3>Codalpha</h3>
 <div class="sub">Java Programming Intern</div>
-<p>Completed Java programming tasks and developed hands-on programming experience.</p>
+<p>
+Completed Java programming tasks and developed
+hands-on programming experience.
+</p>
 </div>
+
 </div>
 </div>
 </section>
@@ -218,7 +402,13 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 <div class="card featured reveal">
 <span class="project-label">⭐ MICROSOFT HACKATHON PROJECT 01</span>
 <h3>User Feedback Synthesizer</h3>
-<p>An AI-powered customer feedback intelligence system designed to collect and remember customer feedback from multiple channels, identify emerging themes, track sentiment changes and connect feedback to product improvements.</p>
+<p>
+An AI-powered customer feedback intelligence system
+designed to collect and remember customer feedback
+from multiple channels, identify emerging themes,
+track sentiment changes and connect feedback
+to product improvements.
+</p>
 <ul>
 <li>Aggregates customer feedback from multiple channels.</li>
 <li>Identifies recurring issues and emerging themes.</li>
@@ -237,7 +427,12 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 <div class="card featured reveal">
 <span class="project-label">⭐ MICROSOFT HACKATHON PROJECT 02</span>
 <h3>IncidentIQ – AI-Powered Incident Response Agent</h3>
-<p>An AI-powered incident response agent designed to analyze incident details and logs, retrieve historical incident context and provide intelligent, context-aware resolution recommendations.</p>
+<p>
+An AI-powered incident response agent designed
+to analyze incident details and logs, retrieve
+historical incident context and provide intelligent,
+context-aware resolution recommendations.
+</p>
 <ul>
 <li>Analyzes incident details and logs.</li>
 <li>Uses persistent memory to recall previous incidents.</li>
@@ -254,9 +449,34 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 </div>
 
 <div class="card reveal">
+<span class="project-label">OASIS INFOBYTE INTERNSHIP PROJECT</span>
+<h3>🍕 Pizza Delivery Application</h3>
+<p>
+Developed a Pizza Delivery Application as part
+of my Oasis Infobyte internship. The project
+focuses on providing a simple application
+experience for pizza ordering and delivery management.
+</p>
+<ul>
+<li>Developed as an internship project.</li>
+<li>Focused on pizza ordering functionality.</li>
+<li>Practiced Python programming and application development.</li>
+</ul>
+<div class="project-tags">
+<span class="skill">Python</span>
+<span class="skill">Application Development</span>
+</div>
+</div>
+
+<div class="card reveal">
 <span class="project-label">DATA & AI PROJECT</span>
 <h3>Smart Community Health Monitoring and Early Warning System for Water-Borne Diseases</h3>
-<p>An AI and data-driven system designed to assess water quality and environmental conditions, classify community risk levels and support early warning and preventive action.</p>
+<p>
+An AI and data-driven system designed to assess
+water quality and environmental conditions,
+classify community risk levels and support
+early warning and preventive action.
+</p>
 <ul>
 <li>Integrates water-quality information.</li>
 <li>Considers environmental conditions and symptoms.</li>
@@ -278,11 +498,22 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 <h2>Achievements & <span class="gradient">Activities</span></h2>
 <p>Learning, participating and growing</p>
 </div>
+
 <div class="grid two">
-<div class="card achievement reveal">🏆 Participated in Smart India Hackathon (SIH).</div>
-<div class="card achievement reveal">💻 Participated in HackX College Hackathon.</div>
-<div class="card achievement reveal">🚀 Participated in Microsoft Hackathon with User Feedback Synthesizer and IncidentIQ.</div>
-<div class="card achievement reveal">📚 Attended technical webinars and learning sessions, including EDC IIT Delhi and Gradguru.</div>
+<div class="card achievement reveal">
+🏆 Participated in Smart India Hackathon (SIH).
+</div>
+<div class="card achievement reveal">
+💻 Participated in HackX College Hackathon.
+</div>
+<div class="card achievement reveal">
+🚀 Participated in Microsoft Hackathon with
+User Feedback Synthesizer and IncidentIQ.
+</div>
+<div class="card achievement reveal">
+📚 Attended technical webinars and learning sessions,
+including EDC IIT Delhi and Gradguru.
+</div>
 </div>
 </section>
 
@@ -291,12 +522,20 @@ I'm Juttu Leela Supriya, a B.Tech student specializing in Computer Science and E
 <h2>Get In <span class="gradient">Touch</span></h2>
 <p>Let's connect and create something amazing</p>
 </div>
+
 <div class="card contact-box reveal">
 <h2>Let's Connect! 👋</h2>
-<p>I'm excited to connect with people, explore opportunities, collaborate on projects and learn new technologies.</p>
+<p>
+I'm excited to connect with people, explore opportunities,
+collaborate on projects and learn new technologies.
+</p>
+
 <div class="contact-links">
-<a href="https://www.linkedin.com/in/leela-supriya-a98727399/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
-<a href="https://github.com/leelasupriya06-cmyk" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+<a href="https://www.linkedin.com/in/leela-supriya-a98727399/"
+target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+
+<a href="https://github.com/leelasupriya06-cmyk"
+target="_blank" rel="noopener noreferrer">💻 GitHub</a>
 </div>
 </div>
 </section>
@@ -312,7 +551,8 @@ const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", () => {
     navLinks.classList.toggle("active");
-    menuBtn.textContent = navLinks.classList.contains("active") ? "✕" : "☰";
+    menuBtn.textContent =
+        navLinks.classList.contains("active") ? "✕" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
@@ -341,6 +581,7 @@ function typeEffect() {
 
     if (!deleting) {
         charIndex++;
+
         if (charIndex > currentWord.length) {
             deleting = true;
             setTimeout(typeEffect, 1200);
@@ -348,6 +589,7 @@ function typeEffect() {
         }
     } else {
         charIndex--;
+
         if (charIndex === 0) {
             deleting = false;
             wordIndex = (wordIndex + 1) % words.length;
@@ -372,7 +614,8 @@ document.querySelectorAll(".reveal").forEach(element => {
     observer.observe(element);
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 </script>
 
 </body>
